@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- Test-only packages (not shipped in Shiftwall.exe). Licenses verified on nuget.org, see THIRD-PARTY-NOTICES.md. -->
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
   </ItemGroup>
   <ItemGroup>
     <!-- Shipped in Shiftwall.exe. Apache-2.0, verified on nuget.org 2026-11-15. -->
